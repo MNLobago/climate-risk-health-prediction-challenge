@@ -1,0 +1,11 @@
+# Libraries used by "Moan Lobago.ipynb" (the solution). Python 3.12, Kaggle GPU image (Tesla T4).
+# The first notebook cell installs the pinned versions below; torch and huggingface_hub come with the Kaggle image.
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn==1.6.1
+catboost==1.2.10
+lightgbm==4.6.0
+tabpfn==9.0.0
+torch==2.10.0            # Kaggle image build 2.10.0+cu128 (CUDA 12.8)
+huggingface_hub          # Kaggle image version; downloads the pinned TabPFN v2 checkpoint

@@ -1,0 +1,12 @@
+# Competition data is not redistributed: get it from the Zindi challenge page
+Train.csv
+Test.csv
+climate_features.csv
+SampleSubmission.csv
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+.env
+
+# Solution output (written by the notebook; not distributed)
+submission_tabpfn_finetuned.csv
